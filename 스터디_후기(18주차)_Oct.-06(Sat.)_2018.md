@@ -19,7 +19,7 @@
 > * [SiFive 기술 심포지움 서울](https://www.facebook.com/brandon.on.tech/photos/a.1061806673901514/1926421777439995/?type=3&eid=ARBTw5WcvDC-_ouk8iS6p-Wvcq7rjfno26X9yZR16maUS7XvmCDtaJsVw2eXUoeZk4DcEMkO8jDMd2kB&__xts__%5B0%5D=68.ARASRW3Mv44Mvn1HlNRdVXcWfOzAVzOVfml9epm5LGsM2qBweIYA_zQCUicJMTGmsn8Zro3atTSGEKaBsHomLJS8hWZdQS6-Qo1YxNZiwZRr-TZLGqpnmdPPnPiJS2S0G7MvVKAKLTs3TuJYRO2PPaAPIy_sRVZSyxWKXv7up7KVrYclcDxgKQ&__tn__=EEHH-R) <br/>
 
 *  FPGA보드 구입처
-  * [이니프로-Terasic Technologies](http://www.inipro.net/goods/goods_list.php?cateCd=006001)
+> * [이니프로-Terasic Technologies](http://www.inipro.net/goods/goods_list.php?cateCd=006001)
 > * [이니프로-Digilent](http://www.inipro.net/goods/goods_list.php?page=2&cateCd=025001)
 > * [엘레파츠](https://www.eleparts.co.kr/goods/catalog?code=001700310011&search_text=cyclone)
 > * [Spartan-7 FPGA가 장착된 Arty S7-50 기판](https://www.digikey.kr/ko/product-highlight/d/digilent/arty-s7-50-board-with-spartan-7-fpga)

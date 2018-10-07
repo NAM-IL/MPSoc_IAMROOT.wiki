@@ -1,23 +1,23 @@
 # 18주차【 10월06일(토) 】
 
 ### 1. 참석 인원 : 4명
-> ▶ 이현구 / 이상철 / 김남일 / 박상수
+> * 이현구 / 이상철 / 김남일 / 박상수
 
 ### 2. 진행 사항
-> ▶ 추후 실습을 위한 Target chip 혹은 Dev. Board 선정을 위한 토의
+> * 추후 실습을 위한 Target chip 혹은 Dev. Board 선정을 위한 토의
 
 
 ### 3. 결정 사항
->  ▶ 
+>  * 
 
 ### 4. Q & A 
->  ▶ 
+>  * 
 
 ### 5. 참고 사항
-> ▶  세미나소식 
+> *  세미나소식 
 > * [SiFive 기술 심포지움 서울](https://www.facebook.com/brandon.on.tech/photos/a.1061806673901514/1926421777439995/?type=3&eid=ARBTw5WcvDC-_ouk8iS6p-Wvcq7rjfno26X9yZR16maUS7XvmCDtaJsVw2eXUoeZk4DcEMkO8jDMd2kB&__xts__%5B0%5D=68.ARASRW3Mv44Mvn1HlNRdVXcWfOzAVzOVfml9epm5LGsM2qBweIYA_zQCUicJMTGmsn8Zro3atTSGEKaBsHomLJS8hWZdQS6-Qo1YxNZiwZRr-TZLGqpnmdPPnPiJS2S0G7MvVKAKLTs3TuJYRO2PPaAPIy_sRVZSyxWKXv7up7KVrYclcDxgKQ&__tn__=EEHH-R) <br/>
 
-> ▶  FPGA보드 구입처
+> *  FPGA보드 구입처
 > * [이니프로-Terasic Technologies](http://www.inipro.net/goods/goods_list.php?cateCd=006001)
 > * [이니프로-Digilent](http://www.inipro.net/goods/goods_list.php?page=2&cateCd=025001)
 > * [엘레파츠](https://www.eleparts.co.kr/goods/catalog?code=001700310011&search_text=cyclone)
@@ -25,7 +25,7 @@
 > * [프로그램 가능 논리 IC 개발 툴 Arty S7-50](https://www.eleparts.co.kr/goods/view?no=5982349)
 > * [Arty](https://reference.digilentinc.com/reference/programmable-logic/arty/start)
 
-> ▶  RISC-V
+> *  RISC-V
 > * [VexRiscv](https://github.com/SpinalHDL/VexRiscv)
 > * [riscv-soc-cores](https://github.com/open-design/riscv-soc-cores)
 > * [SpinalHDL documentation](https://spinalhdl.github.io/SpinalDoc/spinal/lib/riscv/)

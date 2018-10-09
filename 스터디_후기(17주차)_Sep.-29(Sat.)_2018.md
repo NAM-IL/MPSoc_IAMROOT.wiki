@@ -5,7 +5,7 @@
 
 ### 2. 진행 사항
 * chisel-tutorial > wiki 페이지 읽기
->+ Chisel Tutorial 진행 및 실습
+* >+ Chisel Tutorial 진행 및 실습
 >>▶ Basic Types and Operations 》<a href="https://github.com/ucb-bar/chisel-tutorial/wiki/basic-types-and-operations#the-chisel-uint-class" target="_blank"> The Chisel UInt Class</a> 부터 ~ <br/>
 >>▶ Writing Scala Testbenches 》 [Limitations of the Testbench](https://github.com/ucb-bar/chisel-tutorial/wiki/writing-scala-testbenches#limitations-of-the-testbench) 까지
 

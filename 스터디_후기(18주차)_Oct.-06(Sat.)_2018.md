@@ -33,6 +33,10 @@
 > * [RISC-V Cores and SoC Overview](https://riscv.org/risc-v-cores/)
 > * [ECE 4999: INDEPENDENT STUDY ON PortING Amber CPU to DE1](https://people.ece.cornell.edu/land/courses/eceprojectsland/STUDENTPROJ/2016to2017/md874/Report_draft.pdf)
 > * [Keynote: RISC V – Enabling A New Era Of Open Data-Centric Computing Architectures](https://www.youtube.com/watch?v=ATZls4lbwmM)
+> * [BOOM v2: An Open Source Out Of Order RISC V Core](https://www.youtube.com/watch?v=toc2GxL4RyA)
+
+
+
 ***
 
 **[상단으로 이동](https://github.com/NAM-IL/MPSoc_IAMROOT/wiki/%EC%8A%A4%ED%84%B0%EB%94%94_%ED%9B%84%EA%B8%B0(18%EC%A3%BC%EC%B0%A8)_Oct.-06(Sat.)_2018#18%EC%A3%BC%EC%B0%A8-10%EC%9B%9406%EC%9D%BC%ED%86%A0-)**

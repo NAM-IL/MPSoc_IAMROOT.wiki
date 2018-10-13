@@ -3,6 +3,4 @@
 > * 17주차
 > * 18주차
 
-***
-
-# <p align="right">[🔝](https://github.com/NAM-IL/MPSoc_IAMROOT/wiki)</p>                                                     
+# <div align="right" size='11'>[🔝](https://github.com/NAM-IL/MPSoc_IAMROOT/wiki)</div>                                                     

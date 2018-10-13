@@ -5,4 +5,4 @@
 
 ***
 
-# <div style="text-align: right"> [🔝](https://github.com/NAM-IL/MPSoc_IAMROOT/wiki)</div>                                                     
+# <p align="right">[🔝](https://github.com/NAM-IL/MPSoc_IAMROOT/wiki)</p>                                                     

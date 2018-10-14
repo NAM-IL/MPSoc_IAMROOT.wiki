@@ -11,13 +11,14 @@
 
 
 ### 4. Q & A 
-* 다차원 Vec 사용법 관련 ?
+*  
 
 ### 5. 다음 주 진행 할 내용 
 * How to Read Chisel 끝내기 
 * Welcom to Chisel3 Wiki Vs Rocket Env 살펴 보기 
 
 ### 5. 참고 사항
+* 다차원 Vec 사용법 관련 ?
 * freechipsproject/chisel3 > wiki > [Builtin Operators](https://github.com/freechipsproject/chisel3/wiki/Builtin-Operators)<br/>
 * freechipsproject/chisel3 > wiki > [Width Inference](https://github.com/freechipsproject/chisel3/wiki/Width-Inference) 
 

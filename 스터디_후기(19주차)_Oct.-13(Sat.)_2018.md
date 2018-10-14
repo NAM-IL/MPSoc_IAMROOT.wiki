@@ -20,6 +20,10 @@
 ### 5. 참고 사항
 * freechipsproject/chisel3 > wiki > [Builtin Operators](https://github.com/freechipsproject/chisel3/wiki/Builtin-Operators)<br/>
 * freechipsproject/chisel3 > wiki > [Width Inference](https://github.com/freechipsproject/chisel3/wiki/Width-Inference) 
+* [rocket-chip/src/main/](https://github.com/freechipsproject/rocket-chip/tree/master/src/main)
+* [RISC-V "Rocket Chip" SoC Generator in Chisel - 1st RISC-V Workshop](https://www.youtube.com/watch?v=Ir3h3qWcNlg)
+* [[2016] QEMU Support for the RISC-V Instruction Set Architecture by Sagar Karandikar](https://www.youtube.com/watch?v=b5g8u3GA-lo)
+
 
 ***
 

@@ -1,4 +1,6 @@
-# 17주차【 09월29일(토) 】
+<h1 id="top">
+	17주차【 09월29일(토) 】
+</h1>
 
 ### 1. 참석 인원 : 5명
 * 이현구 / 이상철 / 김남일 / 김지성 / 박상수
@@ -22,4 +24,4 @@
 
 ***
 
-# **<div align="right" size='11'>[🔝](https://github.com/NAM-IL/MPSoc_IAMROOT/wiki/%EC%8A%A4%ED%84%B0%EB%94%94_%ED%9B%84%EA%B8%B0(17%EC%A3%BC%EC%B0%A8)_Sep.-29(Sat.)_2018#17%EC%A3%BC%EC%B0%A8-09%EC%9B%9429%EC%9D%BC%ED%86%A0-)</div>**
+# **<div align="right" size='11'>[🔝](#top)</div>**

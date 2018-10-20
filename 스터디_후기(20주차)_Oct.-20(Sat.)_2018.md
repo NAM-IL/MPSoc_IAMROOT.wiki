@@ -17,7 +17,7 @@
 * [How to Read a Chisel Program: The Router Circuit](https://github.com/ucb-bar/chisel-tutorial/wiki/How-to-Read-the-Router-Example)
 * chisel-tutorial/src/main/scala/examples/[Router.scala](https://github.com/ucb-bar/chisel-tutorial/blob/release/src/main/scala/examples/Router.scala)
 * [How to Read a Chisel Program: The Router Circuit, Continued](https://github.com/ucb-bar/chisel-tutorial/wiki/How-to-Read-the-Router-Example-Continued)
-* chisel-tutorial/src/test/scala/examples/[RouterTests.scala](http://chisel-tutorial/src/test/scala/examples/RouterTests.scala)
+* chisel-tutorial/src/test/scala/examples/[RouterTests.scala](https://github.com/ucb-bar/chisel-tutorial/blob/release/src/test/scala/examples/RouterTests.scala)
 * rocket-chip/src/main/scala/[rocket](https://github.com/freechipsproject/rocket-chip/tree/master/src/main/scala/rocket)/
 * [IntelliJ에 Scala 환경설정하기](https://blog.outsider.ne.kr/945)
 

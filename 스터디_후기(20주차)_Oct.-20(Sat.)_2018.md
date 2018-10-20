@@ -7,8 +7,7 @@
 * 이현구 / 김남일 / 김지성 
 
 ### 2. 진행 사항
-* chisel-tutorial 
-> [How to Read Chisel](https://github.com/ucb-bar/chisel-tutorial/wiki/How-to-Read-the-Router-Example) ~ 끝
+* chisel-tutorial : [How to Read Chisel](https://github.com/ucb-bar/chisel-tutorial/wiki/How-to-Read-the-Router-Example) ~ 끝
 
 ### 3. 차주 계획 
 * [Welcom to Chisel3 Wiki](https://github.com/freechipsproject/chisel3/wiki) Vs. Rocket Env 살펴 보기 

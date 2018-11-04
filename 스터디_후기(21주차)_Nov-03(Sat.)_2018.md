@@ -16,7 +16,7 @@
 * [IntelliJ](https://www.jetbrains.com/idea/download/#section=linux)
 * [Install IntelliJ IDEA IDE On Ubuntu 16.04 / 17.10 / 18.04](https://websiteforstudents.com/install-intellij-idea-ide-on-ubuntu-16-04-17-10-18-04/)
 * [Rocket Chip Generator](https://github.com/freechipsproject/rocket-chip)
-* [Simple RISC-V 3-stage Pipeline in Chisel](https://github.com/ucb-bar/riscv-mini)
+* [Simple RISC-V 3-stage Pipeline in Chisel⭐](https://github.com/ucb-bar/riscv-mini)
 
 
 

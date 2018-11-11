@@ -3,20 +3,25 @@
 </h1>
 
 
-### 1. 참석 인원 : 4명
-* 이상철 / 이현구 / 김남일 / 김지성 
+### 1. 참석 인원 : 3명
+* 이상철 / 김남일 / 김지성 
 
 ### 2. 진행 사항
-* IntelliJ IDE를 이용한 개발환경 준비
+* Rocketchip soucre 분석 시작 
+* Chisel / RTL / Wave 비교 시작 
 
-### 3. 차주 계획 
-* 
+### 3. Q & A
+* Instrcuion read address & read data 는 무엇?
 
-### 4. 참고 사항
-* [IntelliJ](https://www.jetbrains.com/idea/download/#section=linux)
-* [Install IntelliJ IDEA IDE On Ubuntu 16.04 / 17.10 / 18.04](https://websiteforstudents.com/install-intellij-idea-ide-on-ubuntu-16-04-17-10-18-04/)
-* [Rocket Chip Generator](https://github.com/freechipsproject/rocket-chip)
-* [Simple RISC-V 3-stage Pipeline in Chisel⭐](https://github.com/ucb-bar/riscv-mini)
+### 4. 차주 계획 
+* 소스 분석 계속 진행 
+
+### 5. 참고 사항
+* [VLSI Systems Design_2011](http://www-inst.eecs.berkeley.edu/~cs250/fa11/)
+* [VLSI Systems Design_2017](http://www-inst.eecs.berkeley.edu/~cs250/sp17/)
+* [Rocket Chip on FPGAs](https://github.com/ucb-bar/fpga-zynq/blob/master/README.md)
+* [SiFive's Freedom platforms](https://github.com/sifive/freedom)
+* [Artix-7 35T Arty FPGA Evaluation Kit](https://www.xilinx.com/products/boards-and-kits/arty.html)
 
 
 

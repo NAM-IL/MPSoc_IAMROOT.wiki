@@ -18,7 +18,9 @@
 * 소스 분석 계속 진행 
 
 ### 5. 참고 사항
-* [서브라임 텍스트(Sublime Text) 플러그인 설치](http://webdir.tistory.com/396)
+* [서브라임 텍스트(Sublime Text)-플러그인 설치](http://webdir.tistory.com/396)
+* [서브라임 텍스트(Sublime Text)-유용한 패키지들 목록](https://opentutorials.org/module/2251/12791)
+* [서브라임 텍스트(Sublime Text)-PackageControl](https://packagecontrol.io/)
 * [riscv-sodor](https://github.com/librecores/riscv-sodor)
 * [learning-journey](https://github.com/Intensivate/learning-journey)
 
